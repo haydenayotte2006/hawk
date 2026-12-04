@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gta",
+    "title": "GTA thumbnail",
+    "before": {
+      "src": "comparison/gta-before-1000.webp",
+      "srcset": "comparison/gta-before-640.webp 640w, comparison/gta-before-1000.webp 1000w, comparison/gta-before-1600.webp 1600w",
+      "alt": "GTA thumbnail \u2014 before"
+    },
+    "after": {
+      "src": "comparison/gta-after-1000.webp",
+      "srcset": "comparison/gta-after-640.webp 640w, comparison/gta-after-1000.webp 1000w, comparison/gta-after-1600.webp 1600w",
+      "alt": "GTA thumbnail \u2014 after"
+    }
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft thumbnail",
+    "before": {
+      "src": "comparison/minecraft-before-1000.webp",
+      "srcset": "comparison/minecraft-before-640.webp 640w, comparison/minecraft-before-1000.webp 1000w, comparison/minecraft-before-1600.webp 1600w",
+      "alt": "Minecraft thumbnail \u2014 before"
+    },
+    "after": {
+      "src": "comparison/minecraft-after-1000.webp",
+      "srcset": "comparison/minecraft-after-640.webp 640w, comparison/minecraft-after-1000.webp 1000w, comparison/minecraft-after-1600.webp 1600w",
+      "alt": "Minecraft thumbnail \u2014 after"
+    }
+  },
+  {
+    "id": "musclebar",
+    "title": "Muscle Bar thumbnail",
+    "before": {
+      "src": "comparison/musclebar-before-1000.webp",
+      "srcset": "comparison/musclebar-before-640.webp 640w, comparison/musclebar-before-1000.webp 1000w, comparison/musclebar-before-1600.webp 1600w",
+      "alt": "Muscle Bar thumbnail \u2014 before"
+    },
+    "after": {
+      "src": "comparison/musclebar-after-1000.webp",
+      "srcset": "comparison/musclebar-after-640.webp 640w, comparison/musclebar-after-1000.webp 1000w, comparison/musclebar-after-1600.webp 1600w",
+      "alt": "Muscle Bar thumbnail \u2014 after"
+    }
+  }
+]
